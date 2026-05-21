@@ -1,0 +1,9 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.modbus.inspector
+productName: Modbus RTU Inspector
+win:
+  target: portable
+files: []
+electronVersion: 30.5.1
